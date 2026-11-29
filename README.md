@@ -1,1 +1,1 @@
-https://github.com/Dumbbus/ono-tebe-nado-a
+https://github.com/Dumbbus/ono-tebe-nado-ad
